@@ -42,4 +42,8 @@ Arduino Create WEB Platform: https://create.arduino.cc/
 
 FileZilla: https://filezilla-project.org/download.php?type=client
 
+BBC News: https://www.bbc.com/news/blogs-trending-35383319
+
+Mexico Baby Thief: https://www.csmonitor.com/1994/0630/30061.html
+
 
